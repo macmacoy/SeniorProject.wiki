@@ -1,6 +1,10 @@
 # Welcome to /project name here/!
 ### /project name here/ is an guitar game for beginners and experienced players alike that want to learn new songs by playing a game! 
 
+All you need to play:
+* A guitar
+* A laptop with a microphone
+
 The exciting features that /project name here/ currently has are:
 
 * Chord recognition
